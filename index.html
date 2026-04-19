@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON CODEX - Anime Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family: 'Inter', sans-serif;
+  background:#05060a;
+  color:#e6f1ff;
+}
+header {
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  background:#0b0f1a;
+  position:sticky;
+  top:0;
+}
+header h1 {
+  font-family:'Orbitron';
+  color:#00f0ff;
+}
+nav a {
+  margin:0 15px;
+  text-decoration:none;
+  color:#aaa;
+}
+nav a:hover { color:#ff008c; }
+.hero {
+  height:90vh;
+  background:url('https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1600') center/cover;
+  display:flex;
+  align-items:center;
+  padding:60px;
+}
+.hero h2 {
+  font-size:60px;
+  font-family:'Orbitron';
+}
+.highlight { color:#ff008c; }
+.btn {
+  padding:12px 20px;
+  border:1px solid #ff008c;
+  margin-top:20px;
+  display:inline-block;
+  color:#fff;
+}
+.section {
+  padding:60px 40px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+  gap:20px;
+}
+.card {
+  background:#0c1220;
+  padding:20px;
+  border-radius:12px;
+  transition:0.3s;
+}
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 0 20px #00f0ff44;
+}
+.card h3 { color:#00f0ff; }
+.tag {
+  display:inline-block;
+  background:#111;
+  padding:5px 10px;
+  margin:5px;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>NEON//CODEX</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#genres">Categories</a>
+<a href="#terms">Glossary</a>
+<a href="#recs">Recs</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>EVERY ANIME GENRE.<br>EVERY WEIRD WORD.<br><span class="highlight">FINALLY EXPLAINED.</span></h2>
+<p>Beginner to hardcore anime guide.</p>
+<a class="btn" href="#genres">Explore</a>
+</div>
+</section>
+
+<section id="genres" class="section">
+<h2>Genres</h2>
+<div class="grid">
+<div class="card"><h3>Shonen</h3><p>Action, growth, fights.</p></div>
+<div class="card"><h3>Shojo</h3><p>Romance, emotions.</p></div>
+<div class="card"><h3>Seinen</h3><p>Dark, mature themes.</p></div>
+<div class="card"><h3>Isekai</h3><p>Another world stories.</p></div>
+<div class="card"><h3>Mecha</h3><p>Robots & sci-fi.</p></div>
+<div class="card"><h3>Slice of Life</h3><p>Everyday life.</p></div>
+</div>
+</section>
+
+<section id="terms" class="section">
+<h2>Glossary</h2>
+<div class="grid">
+<div class="card"><h3>Tsundere</h3><p>Cold → warm personality.</p></div>
+<div class="card"><h3>Yandere</h3><p>Loving but dangerous.</p></div>
+<div class="card"><h3>Deredere</h3><p>Pure happiness.</p></div>
+<div class="card"><h3>Kuudere</h3><p>Emotionless calm.</p></div>
+<div class="card"><h3>Yaoi</h3><p>Male romance.</p></div>
+<div class="card"><h3>Yuri</h3><p>Female romance.</p></div>
+</div>
+</section>
+
+<section id="recs" class="section">
+<h2>Recommendations</h2>
+<div class="grid">
+<div class="card">
+<h3>Beginner</h3>
+<p>Attack on Titan<br>Death Note<br>My Hero Academia</p>
+</div>
+<div class="card">
+<h3>Casual</h3>
+<p>Demon Slayer<br>Jujutsu Kaisen<br>Tokyo Revengers</p>
+</div>
+<div class="card">
+<h3>Hardcore</h3>
+<p>Evangelion<br>Steins;Gate<br>Berserk</p>
+</div>
+</div>
+</section>
+
+</body>
+</html>
